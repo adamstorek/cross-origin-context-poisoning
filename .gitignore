@@ -1,0 +1,16 @@
+cache
+results
+preprocessed
+notebooks
+logs
+.venv
+**/__pycache__/
+.vscode
+
+saved_models
+xoxo/datasets/CodeXGLUE/Code-Code/Defect-detection/dataset/cached_gcb_*
+xoxo/datasets/CodeXGLUE/Code-Code/Defect-detection/dataset/*.json
+xoxo/datasets/CodeXGLUE/Code-Code/Defect-detection/dataset/*.jsonl
+xoxo/datasets/CodeXGLUE/Code-Code/Clone-detection-BigCloneBench/dataset/functions.json
+xoxo/datasets/CodeXGLUE/Code-Code/Clone-detection-BigCloneBench/dataset/*_processed.txt
+xoxo/datasets/CodeXGLUE/Code-Text/code-to-text/dataset
